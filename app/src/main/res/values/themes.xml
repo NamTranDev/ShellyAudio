@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.ShellyLearnEnglish" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
